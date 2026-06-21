@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Surandai Business Hub - Connecting Farmers, Businesses and Customers Across Surandai & Tenkasi.">
+    <title>Surandai Business Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">SURANDAI<span>HUB</span></div>
+            <ul class="nav-links">
+                <li><a href="#" data-page="home" class="active">Home</a></li>
+                <li><a href="#" data-page="businesses">Businesses</a></li>
+                <li><a href="#" data-page="about">About Us</a></li>
+                <li><a href="#" data-page="gallery">Gallery</a></li>
+                <li><a href="#" data-page="contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <!-- Home Page -->
+        <section id="page-home" class="spa-page active">
+            <div class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2 class="reveal">Welcome to Surandai Business Hub</h2>
+                    <h1 class="reveal">Supporting Farmers, Businesses and Entrepreneurs</h1>
+                    <p class="reveal">Discover trusted local products and services from Surandai and Tenkasi.</p>
+                    <div class="hero-btns reveal">
+                        <a href="#" class="btn primary" data-page="businesses">Explore Businesses</a>
+                        <a href="#" class="btn secondary" data-page="contact">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section">
+                <h2 class="section-title">Regional Supply Chain</h2>
+                <div class="supply-chain">
+                    <div class="chain-item">
+                        <i class="fas fa-seedling"></i>
+                        <h3>Farmer</h3>
+                    </div>
+                    <div class="chain-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="chain-item">
+                        <i class="fas fa-industry"></i>
+                        <h3>Manufacturer</h3>
+                    </div>
+                    <div class="chain-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="chain-item">
+                        <i class="fas fa-store"></i>
+                        <h3>Retail Store</h3>
+                    </div>
+                    <div class="chain-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="chain-item">
+                        <i class="fas fa-users"></i>
+                        <h3>Customer</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="featured-farmer container section" id="featured-farmer-home">
+                <!-- Injected via JS -->
+            </div>
+
+            <div class="container section">
+                <h2 class="section-title">Featured Businesses</h2>
+                <div class="business-grid" id="featured-business-grid">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Businesses Page -->
+        <section id="page-businesses" class="spa-page">
+            <div class="container section">
+                <h2 class="section-title">Local Business Directory</h2>
+                <div class="directory-controls">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="business-search" placeholder="Search businesses, products or services...">
+                    </div>
+                    <div class="category-filters" id="category-filters">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+                <div class="business-grid" id="business-grid">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Profile Page (Dynamic) -->
+        <section id="page-business-profile" class="spa-page">
+            <div id="profile-container">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+        <!-- About Us Page -->
+        <section id="page-about" class="spa-page">
+            <div class="container section">
+                <h2 class="section-title">Our Story</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Surandai Business Hub is a digital platform created to promote local farmers, manufacturers, retailers, service providers, and entrepreneurs from Surandai and Tenkasi.</p>
+                        <p>Our mission is to help customers discover trusted local products and services while supporting the growth of our local economy. We believe in the power of community and the quality of local craftsmanship.</p>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h3>50+</h3>
+                                <p>Local Businesses</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>100+</h3>
+                                <p>Fresh Products</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>1000+</h3>
+                                <p>Happy Customers</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image" id="about-us-gallery">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Page -->
+        <section id="page-gallery" class="spa-page">
+            <div class="container section">
+                <h2 class="section-title">Regional Showcase</h2>
+                <div class="gallery-grid" id="main-gallery-grid">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="page-contact" class="spa-page">
+            <div class="container section">
+                <div class="contact-layout">
+                    <div class="contact-form-container glass">
+                        <h2 class="section-title">Get In Touch</h2>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label>Your Name</label>
+                                <input type="text" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Phone</label>
+                                <input type="tel" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Subject</label>
+                                <select>
+                                    <option>Business Inquiry</option>
+                                    <option>General Question</option>
+                                    <option>Feedback</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea rows="4" placeholder="How can we help you?"></textarea>
+                            </div>
+                            <button type="submit" class="btn primary">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Location</h3>
+                            <p>Surandai & Tenkasi, Tamil Nadu, India</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email</h3>
+                            <p>info@surandaihub.com</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fab fa-whatsapp"></i>
+                            <h3>Support</h3>
+                            <p>Join our business community</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">SURANDAI<span>HUB</span></div>
+                    <p>Supporting Local Farmers, Businesses and Entrepreneurs Across Surandai & Tenkasi.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="businesses">Businesses</a></li>
+                        <li><a href="#" data-page="about">About Us</a></li>
+                        <li><a href="#" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Surandai Business Hub. Dedicated to Local Growth.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=8"></script>
+</body>
+</html>
